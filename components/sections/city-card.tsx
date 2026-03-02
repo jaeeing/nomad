@@ -46,7 +46,7 @@ function ScoreBar({
       <span className="w-14 text-muted-foreground shrink-0">{label}</span>
       <div className="flex-1 h-1.5 bg-muted rounded-full overflow-hidden">
         <div
-          className="h-full bg-emerald-500 rounded-full"
+          className="h-full bg-[#4a7c59] rounded-full"
           style={{ width: `${pct}%` }}
         />
       </div>
