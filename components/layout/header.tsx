@@ -11,13 +11,13 @@ const navItems = [
 
 export function Header() {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-border/50">
+    <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#faf7f0]/90 backdrop-blur-md border-b border-[#d4c5a9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 shrink-0">
-            <span className="text-xl">⛺</span>
-            <span className="font-bold text-lg text-foreground">
+            <span className="text-xl">🌿</span>
+            <span className="font-bold text-lg text-[#2d3a2e]">
               노마드코리아
             </span>
           </Link>
@@ -28,7 +28,7 @@ export function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                className="text-sm font-medium text-[#6b7c6b] hover:text-[#4a7c59] transition-colors"
               >
                 {item.label}
               </Link>
@@ -37,10 +37,10 @@ export function Header() {
 
           {/* Auth Buttons */}
           <div className="hidden md:flex items-center gap-2">
-            <Button variant="ghost" size="sm" asChild>
+            <Button variant="ghost" size="sm" className="text-[#6b7c6b] hover:text-[#4a7c59]" asChild>
               <Link href="/login">로그인</Link>
             </Button>
-            <Button size="sm" className="bg-emerald-600 hover:bg-emerald-700 text-white" asChild>
+            <Button size="sm" className="bg-[#4a7c59] hover:bg-[#3d6b4a] text-white" asChild>
               <Link href="/signup">가입</Link>
             </Button>
           </div>
