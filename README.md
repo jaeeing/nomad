@@ -40,9 +40,13 @@ pnpm build
 ```
 nomad/
 ├── app/
-│   ├── globals.css        # 전역 스타일, shadcn CSS 변수
+│   ├── globals.css        # 전역 스타일, shadcn CSS 변수 (네이처 테마)
 │   ├── layout.tsx         # 루트 레이아웃 (Header, Footer 포함)
-│   └── page.tsx           # 홈 페이지
+│   ├── page.tsx           # 홈 페이지
+│   ├── login/
+│   │   └── page.tsx       # 로그인 페이지
+│   └── register/
+│       └── page.tsx       # 회원가입 페이지
 ├── components/
 │   ├── layout/
 │   │   ├── header.tsx     # 고정 상단 네비게이션
@@ -81,6 +85,8 @@ nomad/
 | F-08 | 도시 비교 CTA | `city-compare-cta.tsx` | Client |
 | F-09 | 커뮤니티 가입 배너 | `community-cta.tsx` | Server |
 | F-10 | 푸터 | `footer.tsx` | Server |
+| F-11 | 로그인 페이지 | `app/login/page.tsx` | Server |
+| F-12 | 회원가입 페이지 | `app/register/page.tsx` | Server |
 
 ---
 
@@ -93,6 +99,20 @@ nomad/
 
 ---
 
+## 디자인 테마
+
+**네이처(Nature) 테마** 적용 중
+
+| 항목 | 값 |
+|------|----|
+| 배경 | `#faf7f0` (따뜻한 크림) |
+| 주요 색상 | `#4a7c59` (포레스트 그린) |
+| 텍스트 | `#2d3a2e` (딥 포레스트) |
+| 보조 색상 | `#c4714a` (테라코타) |
+| 보더 | `#d4c5a9` |
+
+---
+
 ## 현재 상태 (UI Only)
 
 기능 구현 없이 **UI 마크업만** 작성된 상태입니다.
@@ -101,6 +121,7 @@ nomad/
 - 필터/정렬은 상태만 존재하며 실제 필터링 미구현
 - 검색, 북마크, 좋아요/싫어요 등 API 연동 미구현
 - `/cities`, `/ranking`, `/community` 등 하위 페이지 미구현
+- 로그인 / 회원가입 페이지 UI 완료, 실제 인증 미구현
 
 ---
 
@@ -110,7 +131,7 @@ nomad/
 - [ ] 필터/정렬 실제 동작 연동
 - [ ] 기상청 API 날씨 연동
 - [ ] 카카오맵 지도뷰
-- [ ] 회원가입 / 로그인
+- [x] 회원가입 / 로그인 UI (`/login`, `/register`)
 - [ ] 북마크, 좋아요 기능
 - [ ] 도시 비교 페이지 (v2)
 - [ ] 커뮤니티 (채팅, 밋업, 리뷰)

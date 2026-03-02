@@ -41,7 +41,7 @@ export function Header() {
               <Link href="/login">로그인</Link>
             </Button>
             <Button size="sm" className="bg-[#4a7c59] hover:bg-[#3d6b4a] text-white" asChild>
-              <Link href="/signup">가입</Link>
+              <Link href="/register">가입</Link>
             </Button>
           </div>
 
